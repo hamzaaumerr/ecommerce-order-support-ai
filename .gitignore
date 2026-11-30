@@ -1,0 +1,25 @@
+# Secrets
+.env
+.streamlit/config.toml
+
+# Python
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local data and databases
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+data/processed/.gitkeep
+!data/processed/ecommerce_support.db.gz
+__pycache__/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
